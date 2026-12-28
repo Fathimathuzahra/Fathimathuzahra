@@ -4,7 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Full-Stack+Developer;Data+Science+%26+AI+Enthusiast;Turning+ideas+into+useful+software" alt="Animated introduction" />
 
-<img src="https://raw.githubusercontent.com/Fathimathuzahra/Personal-Portfolio/main/assets/Fathimathuzahra.png" width="175" alt="Fathimathu Zahra" />
 
 **Full-Stack Developer · Data Science & AI · MCA Graduate**  
 Kannur, Kerala, India · Open to collaboration and early-career opportunities
@@ -57,26 +56,6 @@ I enjoy building useful, user-focused software and learning how thoughtful engin
 | **Higher Secondary (+2), 2019–2021** | Kerala State Board · Zahra Higher Secondary School | 93.33% |
 | **SSLC, 2016–2019** | Kerala State Board · Zahra High School | 97% |
 
-## Certifications & learning
-
-A few certificate previews from my [portfolio](https://fathimathuzahra.vercel.app/) (select an image to open it):
-
-<p align="center">
-  <a href="https://raw.githubusercontent.com/Fathimathuzahra/Personal-Portfolio/main/assets/certificates/acrobite.jpg"><img src="https://raw.githubusercontent.com/Fathimathuzahra/Personal-Portfolio/main/assets/certificates/acrobite.jpg" width="185" alt="Acrobite software development internship certificate" /></a>
-  <a href="https://raw.githubusercontent.com/Fathimathuzahra/Personal-Portfolio/main/assets/certificates/softronics.jpg"><img src="https://raw.githubusercontent.com/Fathimathuzahra/Personal-Portfolio/main/assets/certificates/softronics.jpg" width="185" alt="Softronics Python and data science certificate" /></a>
-  <a href="https://raw.githubusercontent.com/Fathimathuzahra/Personal-Portfolio/main/assets/certificates/frontend-react.jpg"><img src="https://raw.githubusercontent.com/Fathimathuzahra/Personal-Portfolio/main/assets/certificates/frontend-react.jpg" width="185" alt="HackerRank Frontend Developer React certificate" /></a>
-  <a href="https://raw.githubusercontent.com/Fathimathuzahra/Personal-Portfolio/main/assets/certificates/nptel-iot.jpg"><img src="https://raw.githubusercontent.com/Fathimathuzahra/Personal-Portfolio/main/assets/certificates/nptel-iot.jpg" width="185" alt="NPTEL Internet of Things certificate" /></a>
-</p>
-
-- Software Development Internship — Acrobite
-- Python and Data Science — Softronics
-- Python for Data Science — Infosys SpringBoard
-- Introduction to Internet of Things — NPTEL, IIT Kharagpur (Elite, 78%)
-- Frontend Developer (React) and R Intermediate — HackerRank
-- Data Analytics Using Python — Edunet Foundation / ASAP Kerala
-- The Ultimate CV Masterclass and additional Infosys SpringBoard coursework
-
-[See certificates and details](https://github.com/Fathimathuzahra/Personal-Portfolio/tree/main/assets/certificates) · [Certificate repository](https://github.com/Fathimathuzahra/certifications)
 
 ## Technical toolkit
 
