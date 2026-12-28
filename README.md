@@ -37,6 +37,16 @@ I build practical web applications and explore how AI and data can make workflow
 
 [![Explore all repositories](https://img.shields.io/badge/Explore-all%20repositories-334155?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fathimathuzahra?tab=repositories)
 
+## Contribution garden
+
+A little animation powered by my GitHub contribution graph. The graphic refreshes daily; the first version appears after the workflow completes.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fathimathuzahra/Fathimathuzahra/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fathimathuzahra/Fathimathuzahra/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated snake traversing my GitHub contribution graph" src="https://raw.githubusercontent.com/Fathimathuzahra/Fathimathuzahra/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
 ## Toolkit
 
 <p align="center">
